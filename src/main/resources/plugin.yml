@@ -1,0 +1,21 @@
+name: AmazingAnnounces
+version: '${project.version}'
+main: cc.kickbyte.announces.AmazingAnnounces
+api-version: '1.18'
+
+prefix: AmazingAnnounces
+authors: [SuperCHIROK1]
+description: Lightweight and high-performance auto-announcement system for modern servers
+website: https://github.com/SuperCHIROK1
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  amazingannounces:
+    aliases: [announces, aa]
+    description: Main plugin command
+
+permissions:
+  aannounces.admin:
+    description: Admin permission
