@@ -22,8 +22,8 @@ public class TitleAction implements Action {
         }
 
         player.showTitle(Title.title(
-                Text.colorize(args[0]),
-                Text.colorize(args[1]),
+                Text.colorize(args[0], player),
+                Text.colorize(args[1], player),
                 Title.Times.times(fadeIn, stay, fadeOut)
         ));
     }
